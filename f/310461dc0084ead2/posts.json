@@ -26,6 +26,32 @@
   "addedAt": "2026-12-20T20:50:51.496Z"
  },
  {
+  "id": "2026-12-21-digital-1",
+  "date": "2026-12-21",
+  "theme": "digital",
+  "naverCategory": "IT",
+  "themeLabel": "디지털 생활",
+  "index": 1,
+  "slot": "09:00",
+  "title": "문자 예약 전송 방법, 갤럭시·아이폰·카톡 버튼이 다 달라요",
+  "keyword": "문자 예약 전송",
+  "aiImages": false,
+  "category": "디지털 생활",
+  "naverTopic": "IT·컴퓨터",
+  "hashtags": [
+   "#문자예약전송",
+   "#갤럭시문자예약",
+   "#아이폰예약문자",
+   "#카카오톡예약메시지",
+   "#새해인사",
+   "#카카오톡",
+   "#디지털생활"
+  ],
+  "path": "2026-12-21/2026-12-21-digital-1/",
+  "dashboardPostId": "2026-12-21-digital-1",
+  "addedAt": "2026-12-20T21:16:00.358Z"
+ },
+ {
   "id": "2026-12-21-routine-1",
   "date": "2026-12-21",
   "theme": "routine",

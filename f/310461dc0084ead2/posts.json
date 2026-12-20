@@ -1,5 +1,56 @@
 [
  {
+  "id": "2026-12-21-money-1",
+  "date": "2026-12-21",
+  "theme": "money",
+  "naverCategory": "금융",
+  "themeLabel": "돈 되는 생활",
+  "index": 1,
+  "slot": "07:30",
+  "title": "연말정산 부양가족 공제 조건 확인 방법, 부모님 연금 516만 원 선",
+  "keyword": "연말정산 부양가족 공제 조건",
+  "aiImages": false,
+  "category": "돈 되는 생활",
+  "naverTopic": "비즈니스·경제",
+  "hashtags": [
+   "#연말정산부양가족공제조건",
+   "#부양가족소득금액",
+   "#부모님국민연금공제",
+   "#부양가족중복공제",
+   "#인적공제",
+   "#연말정산",
+   "#생활금융"
+  ],
+  "path": "2026-12-21/2026-12-21-money-1/",
+  "dashboardPostId": "2026-12-21-money-1",
+  "addedAt": "2026-12-20T20:50:51.496Z"
+ },
+ {
+  "id": "2026-12-21-routine-1",
+  "date": "2026-12-21",
+  "theme": "routine",
+  "naverCategory": "루틴",
+  "themeLabel": "루틴 & 자기관리",
+  "index": 1,
+  "slot": "10:30",
+  "title": "초등학교 입학연기 신청 12월 31일까지, 2020년생은 아이와 함께",
+  "keyword": "초등학교 입학연기 신청",
+  "aiImages": false,
+  "category": "루틴 & 자기관리",
+  "naverTopic": "일상·생각",
+  "hashtags": [
+   "#초등학교입학연기신청",
+   "#입학연기취학유예차이",
+   "#초등학교조기입학",
+   "#2027초등입학",
+   "#예비초등",
+   "#생활관리"
+  ],
+  "path": "2026-12-21/2026-12-21-routine-1/",
+  "dashboardPostId": "2026-12-21-routine-1",
+  "addedAt": "2026-12-20T20:50:51.555Z"
+ },
+ {
   "id": "2026-12-20-money-1",
   "date": "2026-12-20",
   "theme": "money",
@@ -302,80 +353,5 @@
   "path": "2026-12-17/2026-12-17-travel-1/",
   "dashboardPostId": "2026-12-17-travel-1",
   "addedAt": "2026-12-17T02:41:18.103Z"
- },
- {
-  "id": "2026-12-16-money-1",
-  "date": "2026-12-16",
-  "theme": "money",
-  "naverCategory": "금융",
-  "themeLabel": "돈 되는 생활",
-  "index": 1,
-  "slot": "07:30",
-  "title": "국민연금 보험료율 2027년 10%, 1월부터 달라지는 3가지",
-  "keyword": "국민연금 보험료율 2027",
-  "aiImages": false,
-  "category": "돈 되는 생활",
-  "naverTopic": "비즈니스·경제",
-  "hashtags": [
-   "#국민연금보험료율2027",
-   "#국민연금보험료계산",
-   "#국민연금보험료소득공제",
-   "#국민연금",
-   "#새해달라지는제도",
-   "#생활금융"
-  ],
-  "path": "2026-12-16/2026-12-16-money-1/",
-  "dashboardPostId": "2026-12-16-money-1",
-  "addedAt": "2026-12-15T20:51:06.938Z"
- },
- {
-  "id": "2026-12-16-digital-1",
-  "date": "2026-12-16",
-  "theme": "digital",
-  "naverCategory": "IT",
-  "themeLabel": "디지털 생활",
-  "index": 1,
-  "slot": "09:00",
-  "title": "바이브 종료 백업 12월 31일 오후 2시까지, 재생목록은 앱에서만",
-  "keyword": "바이브 종료 백업",
-  "aiImages": false,
-  "category": "디지털 생활",
-  "naverTopic": "IT·컴퓨터",
-  "hashtags": [
-   "#바이브종료백업",
-   "#바이브재생목록백업",
-   "#바이브스포티파이옮기기",
-   "#네이버바이브",
-   "#음악앱",
-   "#디지털생활"
-  ],
-  "path": "2026-12-16/2026-12-16-digital-1/",
-  "dashboardPostId": "2026-12-16-digital-1",
-  "addedAt": "2026-12-15T20:51:07.045Z"
- },
- {
-  "id": "2026-12-16-routine-1",
-  "date": "2026-12-16",
-  "theme": "routine",
-  "naverCategory": "루틴",
-  "themeLabel": "루틴 & 자기관리",
-  "index": 1,
-  "slot": "10:30",
-  "title": "독감 예방접종 무료 대상, 12월에 맞아도 늦지 않을까?",
-  "keyword": "독감 예방접종 무료 대상",
-  "aiImages": false,
-  "category": "루틴 & 자기관리",
-  "naverTopic": "건강·의학",
-  "hashtags": [
-   "#독감예방접종무료대상",
-   "#독감예방접종기간",
-   "#독감2회접종",
-   "#독감무료접종병원",
-   "#국가예방접종",
-   "#생활관리"
-  ],
-  "path": "2026-12-16/2026-12-16-routine-1/",
-  "dashboardPostId": "2026-12-16-routine-1",
-  "addedAt": "2026-12-15T20:51:07.097Z"
  }
 ]
